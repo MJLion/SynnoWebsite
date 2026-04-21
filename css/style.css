@@ -1,0 +1,161 @@
+body {
+    height: 100vh;
+    height: 100dvh;
+}
+
+/* Navigation Bar */
+#navbar {
+    background-color: black;
+}
+
+nav ul{
+    gap: 20px;
+}
+
+.nav-item {
+    border: 1px solid white;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#navbar .nav-link {
+    transition: all 0.3s ease;
+}
+
+/* Neon green hover */
+#navbar .nav-link:hover {
+    color: #39ff14 !important; /* neon green */
+    text-shadow: 
+        0 0 5px #39ff14,
+        0 0 10px #39ff14,
+        0 0 20px #39ff14;
+}
+
+/* Home page */
+
+#header {
+    min-height: 50vh;
+    background: linear-gradient(90deg, #9ebd13 0%, #008552 100%);
+    padding: 50px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    h1{
+        color: white;
+        font-weight: bold;
+    }
+
+    p {
+        color: white;
+        font-weight: bold;
+        text-align: center;
+    }
+}
+
+.info {
+    font-size: 25px;
+    padding: 50px;
+
+    .h2{
+        font-size: 30px;
+        font-weight: bold;
+    }
+    
+}
+
+.btn {
+    height: 100px;
+    width: 200px;
+    font-size: 20px !important;
+    border-radius: 12px !important;
+    background-color: #008552 !important;
+    color: #008552;
+}
+
+/* Quotation page */
+
+.quote {
+    padding: 50px;
+}
+
+/* Card style */
+.card {
+    background: linear-gradient(90deg, #9ebd13 0%, #008552 100%);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* Headings */
+h1 {
+    margin-bottom: 15px;
+    color: white;
+}
+
+h2 {
+    margin-bottom: 10px;
+    color: white;
+}
+
+.card p {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Lists */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+    color: white;
+}
+
+/* Pricing layout */
+.pricing {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap; 
+
+    h2{
+        color: black;
+    }
+}
+
+.pricing li{
+    color: black;
+}
+
+.pricing-box {
+    flex: 1;
+    background: #f9fafc;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+    color: black;
+}
+
+/*Option B*/
+.option-b {
+    color: black;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Notes section */
+.note {
+    border-left: 5px solid #f39c12;
+}
+
+.button a {
+    text-align: center;
+    padding-top: 15px;
+}
